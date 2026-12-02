@@ -61,7 +61,7 @@ BDUSS | xxxxxxxxxxx
 
 ## 成功了
 
-每天早上`6:30`将会自动进行签到。`tieba.yml` 中的 `workflow-keepalive` job 会自动保持该定时工作流处于启用状态。
+每天早上`6:00`将会自动进行签到。`tieba.yml` 中的 `workflow-keepalive` job 会自动保持该定时工作流处于启用状态。
 
 
 Name | Value
